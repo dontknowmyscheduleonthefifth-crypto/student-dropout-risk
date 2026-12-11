@@ -1,0 +1,225 @@
+{
+  "selected": "logistic",
+  "development_rows": 7680,
+  "holdout_rows": 1920,
+  "class_counts": {
+    "0": 7488,
+    "1": 2112
+  },
+  "test_predictions": {
+    "0": 1909,
+    "1": 491
+  },
+  "models": {
+    "majority": {
+      "threshold": 0.5,
+      "oof": {
+        "macro_f1": 0.4381858083394294,
+        "risk_recall": 0.0,
+        "risk_precision": 0.0,
+        "risk_f1": 0.0,
+        "confusion_matrix": [
+          [
+            5990,
+            0
+          ],
+          [
+            1690,
+            0
+          ]
+        ]
+      },
+      "holdout": {
+        "macro_f1": 0.4382679929783499,
+        "risk_recall": 0.0,
+        "risk_precision": 0.0,
+        "risk_f1": 0.0,
+        "confusion_matrix": [
+          [
+            1498,
+            0
+          ],
+          [
+            422,
+            0
+          ]
+        ]
+      }
+    },
+    "logistic": {
+      "threshold": 0.46499999999999997,
+      "oof": {
+        "macro_f1": 0.8530463144161775,
+        "risk_recall": 0.7473372781065089,
+        "risk_precision": 0.7918495297805642,
+        "risk_f1": 0.7689497716894977,
+        "confusion_matrix": [
+          [
+            5658,
+            332
+          ],
+          [
+            427,
+            1263
+          ]
+        ]
+      },
+      "holdout": {
+        "macro_f1": 0.8460643085293982,
+        "risk_recall": 0.7061611374407583,
+        "risk_precision": 0.8119891008174387,
+        "risk_f1": 0.7553865652724968,
+        "confusion_matrix": [
+          [
+            1429,
+            69
+          ],
+          [
+            124,
+            298
+          ]
+        ]
+      }
+    },
+    "logistic_balanced": {
+      "threshold": 0.77,
+      "oof": {
+        "macro_f1": 0.8526607278142062,
+        "risk_recall": 0.7337278106508875,
+        "risk_precision": 0.8041504539559015,
+        "risk_f1": 0.7673267326732673,
+        "confusion_matrix": [
+          [
+            5688,
+            302
+          ],
+          [
+            450,
+            1240
+          ]
+        ]
+      },
+      "holdout": {
+        "macro_f1": 0.838496944900541,
+        "risk_recall": 0.6824644549763034,
+        "risk_precision": 0.8135593220338984,
+        "risk_f1": 0.7422680412371134,
+        "confusion_matrix": [
+          [
+            1432,
+            66
+          ],
+          [
+            134,
+            288
+          ]
+        ]
+      }
+    },
+    "logistic_quadratic": {
+      "threshold": 0.42500000000000004,
+      "oof": {
+        "macro_f1": 0.8468540105525126,
+        "risk_recall": 0.729585798816568,
+        "risk_precision": 0.7898782831518257,
+        "risk_f1": 0.758535835127653,
+        "confusion_matrix": [
+          [
+            5662,
+            328
+          ],
+          [
+            457,
+            1233
+          ]
+        ]
+      },
+      "holdout": {
+        "macro_f1": 0.8380883659661545,
+        "risk_recall": 0.6943127962085308,
+        "risk_precision": 0.7983651226158038,
+        "risk_f1": 0.7427122940430925,
+        "confusion_matrix": [
+          [
+            1424,
+            74
+          ],
+          [
+            129,
+            293
+          ]
+        ]
+      }
+    },
+    "hist_gradient_boosting": {
+      "threshold": 0.48,
+      "oof": {
+        "macro_f1": 0.8439822560936867,
+        "risk_recall": 0.7242603550295857,
+        "risk_precision": 0.7861271676300579,
+        "risk_f1": 0.7539267015706806,
+        "confusion_matrix": [
+          [
+            5657,
+            333
+          ],
+          [
+            466,
+            1224
+          ]
+        ]
+      },
+      "holdout": {
+        "macro_f1": 0.8443302401596208,
+        "risk_recall": 0.7132701421800948,
+        "risk_precision": 0.7984084880636605,
+        "risk_f1": 0.753441802252816,
+        "confusion_matrix": [
+          [
+            1422,
+            76
+          ],
+          [
+            121,
+            301
+          ]
+        ]
+      }
+    },
+    "ensemble": {
+      "threshold": 0.42500000000000004,
+      "oof": {
+        "macro_f1": 0.8497986415357431,
+        "risk_recall": 0.755621301775148,
+        "risk_precision": 0.774408732565191,
+        "risk_f1": 0.7648996705600479,
+        "confusion_matrix": [
+          [
+            5618,
+            372
+          ],
+          [
+            413,
+            1277
+          ]
+        ]
+      },
+      "holdout": {
+        "macro_f1": 0.8467567816468324,
+        "risk_recall": 0.7227488151658767,
+        "risk_precision": 0.7963446475195822,
+        "risk_f1": 0.7577639751552795,
+        "confusion_matrix": [
+          [
+            1420,
+            78
+          ],
+          [
+            117,
+            305
+          ]
+        ]
+      }
+    }
+  }
+}
